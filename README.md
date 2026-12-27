@@ -1,4 +1,4 @@
-# Mahdi Habibi
+# Tural Nazarlou
 
 ### Full-Stack Engineer | TypeScript | Python | React | Next.js | NestJS | Django
 
